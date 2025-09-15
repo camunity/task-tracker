@@ -1,0 +1,1 @@
+A simple HTML / CSS / JS project teaching best practices of DOM manipulation and working with arrays!
